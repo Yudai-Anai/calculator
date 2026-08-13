@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+#display {
+    width: 220px;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.buttons {
+    width: 250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    height: 55px;
+    font-size: 20px;
+}
+
+.plus {
+    grid-column: 4;
+    grid-row: 4 / 6;
+
+    height: 118px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.equal {
+    grid-column: 1 / 3;
+    grid-row: 5;
+}
+
+.backspace {
+    grid-column: 3;
+    grid-row: 5;
+}
